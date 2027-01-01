@@ -1,4 +1,4 @@
-{ pkgs, spotatui, ... }:
+{ pkgs, ... }:
 
 {
   home.username = "bowen";
@@ -19,8 +19,8 @@
     lazygit
     btop
 
-    # media
-    spotatui.packages.${pkgs.stdenv.hostPlatform.system}.default
+    # writing
+    obsidian
 
     # social
     vesktop

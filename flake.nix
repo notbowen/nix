@@ -5,7 +5,6 @@
     nixpkgs.url = "github:NixOS/nixpkgs/nixpkgs-unstable";
     nix-homebrew.url = "github:zhaofengli/nix-homebrew";
     nixvim.url = "github:nix-community/nixvim";
-    spotatui.url = "github:LargeModGames/spotatui";
 
     nix-darwin = {
       url = "github:nix-darwin/nix-darwin/master";
@@ -26,7 +25,6 @@
       nixpkgs,
       home-manager,
       nixvim,
-      spotatui,
     }:
     {
       darwinConfigurations."macdonels" = nix-darwin.lib.darwinSystem {
@@ -38,7 +36,6 @@
             home-manager.useGlobalPkgs = true;
             home-manager.useUserPackages = true;
             home-manager.sharedModules = [ nixvim.homeModules.nixvim ];
-            home-manager.extraSpecialArgs = { inherit spotatui; };
             home-manager.users.bowen = import ./bowen/home.nix;
           }
 
