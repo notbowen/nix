@@ -29,6 +29,7 @@
         { app = "/Applications/Safari.app"; }
         { app = "/Applications/WezTerm.app"; }
         { app = "/System/Applications/Calendar.app"; }
+        { app = "/Users/bowen/Applications/Home Manager Apps/Obsidian.app"; }
         { app = "/Applications/WhatsApp.app"; }
         { app = "/Applications/Telegram.app"; }
         { app = "/Users/bowen/Applications/Home Manager Apps/Vesktop.app"; }
