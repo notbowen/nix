@@ -14,6 +14,9 @@
       # coding
       "wezterm"
 
+      # media
+      "spotify"
+
       # social
       "whatsapp"
       "telegram"
