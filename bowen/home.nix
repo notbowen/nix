@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ pkgs, spotatui, ... }:
 
 {
   home.username = "bowen";
@@ -10,12 +10,17 @@
     raycast
     betterdisplay
     rectangle
+    shottr
 
     # coding
     maple-mono.NF-unhinted
     eza
     bat
     lazygit
+    btop
+
+    # media
+    spotatui.packages.${pkgs.stdenv.hostPlatform.system}.default
 
     # social
     vesktop
