@@ -9,6 +9,7 @@
     casks = [
       # macOS essentials
       "scroll-reverser"
+      "bitwarden"
 
       # coding
       "wezterm"
