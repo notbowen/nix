@@ -57,6 +57,7 @@
 
     NSGlobalDomain = {
       AppleInterfaceStyle = "Dark";
+      AppleScrollerPagingBehavior = true;
       NSAutomaticSpellingCorrectionEnabled = false;
       NSAutomaticPeriodSubstitutionEnabled = false;
     };
